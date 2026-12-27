@@ -33,7 +33,7 @@ pip install -r requirements.txt
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/Azaki21421/WindowsSoundControl.git
+git clone https://github.com/Azaki2141/WindowsSoundControl.git
 cd WindowsSoundControl
 ```
 
